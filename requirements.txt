@@ -1,0 +1,9 @@
+# 交通标志检测 - 轻量化 YOLO（课程作业）
+# Python 3.14 环境验证：torch>=2.9 提供对 Python 3.14 的官方支持
+ultralytics>=8.3.0,<8.4.0
+torch>=2.9.0
+torchvision>=0.24.0
+opencv-python>=4.10.0
+numpy>=1.26.0
+PyYAML>=6.0
+pandas>=2.2.0
